@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GENESCAN INDIA : AI Type Classification for RGM</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header id="hero">
+    <div class="container">
+      <nav>
+        <div class="logo">
+          <span class="logo-icon">🧬</span>GENESCAN INDIA
+        </div>
+      </nav>
+      <div class="hero-content">
+        <h1>Scanning for Genetic Excellence</h1>
+        <p>GENESCAN INDIA is the AI engine that brings unmatched objectivity and standardization to Animal Type Classification (ATC), ensuring high-quality data for the Rashtriya Gokul Mission's breeding programs.</p>
+        <a href="#demo" class="btn-cta">Try the Demo Now</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="workflow" class="section bg-mid">
+    <div class="container">
+      <h2 class="section-title">The Simple 3-Step GENESCAN INDIA Workflow</h2>
+      <div class="workflow-grid">
+        <div class="step-card">
+          <span class="step-icon">📱</span>
+          <h3>Capture: Field Ready Image</h3>
+          <p>Field staff capture the bovine image on a standard mobile device. The system automatically calibrates for scale and perspective.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-icon">🔬</span>
+          <h3>Analyze: AI Quantification</h3>
+          <p>Deep Learning models locate anatomical key points and calculate physical traits with scientific precision.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-icon">💾</span>
+          <h3>Score: Seamless BPA Save</h3>
+          <p>Standardized ATC scores are generated and auto-recorded directly to the animal's record in the Bharat Pashudhan App via secure API.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="demo" class="section">
+    <div class="container">
+      <h2 class="section-title">GENESCAN INDIA Live Demo</h2>
+      <div class="demo-content">
+        <div class="upload-area">
+          <p>Upload a bovine image to simulate the AI scoring process.</p>
+          <input type="file" id="image-upload" accept="image/*">
+          <label for="image-upload" class="btn-cta" style="margin-top: 20px;">Upload Animal Image</label>
+        </div>
+        <div class="results-area">
+          <h3>Analysis Results</h3>
+          <img id="analysis-image" alt="Uploaded Animal Image">
+          <div id="demo-placeholder">
+            <p style="color: var(--primary-color);">Image will appear here, and the analysis will show below.</p>
+            <p style="font-size: 0.9rem;">(Use a clear side-profile photo of a cow or buffalo.)</p>
+          </div>
+          <div class="analysis-result" id="analysis-output" style="display: none; margin-top: 20px;"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="value" class="section bg-mid">
+    <div class="container">
+      <h2 class="section-title">Core Value to RGM and Breeding Programs</h2>
+      <div class="value-grid">
+        <div class="value-item">
+          <span class="value-icon">💯</span>
+          <div class="value-content">
+            <h3>Objective Data Guarantee</h3>
+            <p>Eliminate human error and bias. GENESCAN INDIA provides consistent, quantitative data crucial for scientific genetic analysis (PT/PS).</p>
+          </div>
+        </div>
+        <div class="value-item">
+          <span class="value-icon">⏱️</span>
+          <div class="value-content">
+            <h3>Rapid Evaluation</h3>
+            <p>Transforms a subjective, multi-minute manual process into an accurate, AI-validated score in under 10 seconds.</p>
+          </div>
+        </div>
+        <div class="value-item">
+          <span class="value-icon">🌐</span>
+          <div class="value-content">
+            <h3>National Standardization</h3>
+            <p>Ensure every animal across the country is scored using the exact same metric, dramatically improving data comparability.</p>
+          </div>
+        </div>
+        <div class="value-item">
+          <span class="value-icon">🔗</span>
+          <div class="value-content">
+            <h3>BPA Integration</h3>
+            <p>Immediate, automated data transfer eliminates clerical errors and streamlines the entire RGM workflow.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <div class="container">
+      <h2 class="section-title">Ready for AI-Driven Genetic Precision?</h2>
+      <p>Adopt GENESCAN INDIA to ensure the highest quality data for identifying your elite dams and future breeding bulls.</p>
+      <button class="btn-cta" onclick="document.getElementById('integrationModal').style.display='block'">Request Integration Pilot</button>
+      <p class="copyright">&copy; 2024 GENESCAN INDIA. Setting the standard for Animal Type Classification.</p>
+    </div>
+  </footer>
+
+  <div id="integrationModal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn" onclick="document.getElementById('integrationModal').style.display='none'">&times;</span>
+      <h3>Pilot Integration Request</h3>
+      <p style="color: var(--light-text); margin-bottom: 20px;">Thank you for your interest in GENESCAN INDIA!</p>
+      <p style="color: var(--light-text); font-size: 1rem;">To initiate the pilot program under the RGM, your request is being forwarded to the National Dairy Development Board (NDDB) and Department of Animal Husbandry and Dairying (DAHD) project heads.</p>
+      <p style="color: var(--secondary-color); font-weight: 600; margin-top: 15px;">A project representative will contact you shortly to discuss API setup and field testing.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
